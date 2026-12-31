@@ -1,6 +1,6 @@
 name: reactive_wechat_camera_picker
 description: Wrapper around wechat_camera_picker to use with reactive_forms.
-version: 4.0.1
+version: 5.0.0
 repository: https://github.com/artflutter/reactive_forms_widgets/tree/master/packages/reactive_wechat_camera_picker
 issue_tracker: https://github.com/artflutter/reactive_forms_widgets/issues
 

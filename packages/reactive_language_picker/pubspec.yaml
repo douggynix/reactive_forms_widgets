@@ -1,6 +1,6 @@
 name: reactive_language_picker
 description: Wrapper around language_picker to use with reactive_forms.
-version: 2.0.2
+version: 3.0.0
 repository: https://github.com/artflutter/reactive_forms_widgets/tree/master/packages/reactive_language_picker
 issue_tracker: https://github.com/artflutter/reactive_forms_widgets/issues
 
