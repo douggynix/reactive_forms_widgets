@@ -224,6 +224,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.13.0"
+  material_ui:
+    dependency: "direct main"
+    description:
+      name: material_ui
+      sha256: "47b4acbb50683230000996cedd2a5ea511c2106c818db8ee28155ba0f0e26063"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.0.1"
   meta:
     dependency: transitive
     description:
@@ -286,7 +294,7 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "4.0.1"
+    version: "5.0.0"
   sensors_plus:
     dependency: transitive
     description:
@@ -438,4 +446,4 @@ packages:
     version: "1.0.0"
 sdks:
   dart: ">=3.11.0-0 <4.0.0"
-  flutter: ">=3.19.0"
+  flutter: ">=3.35.0"
